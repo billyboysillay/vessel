@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vessel",
+  "version": "${version}",
+  "name": "Vessel Moveset",
+  "description": "A Minecraft take on the Vessel (Yuji / Sukuna) moveset from Jujutsu Shenanigans. Use /vessel to toggle.",
+  "authors": ["you"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.vessel.VesselMod"],
+    "client": ["com.example.vessel.VesselClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
